@@ -1,4 +1,4 @@
-# Schedule Lab — scheduling engine MVP
+# dynamic-scheduling-engine (Schedule Lab)
 
 A local, deterministic baseline for resource-constrained multi-project scheduling. This is a starter implementation, not an optimal solver. All included data is generated and fictional.
 
