@@ -1,0 +1,733 @@
+{
+  "horizon": 210,
+  "capacities": {
+    "engineering": 4,
+    "analytics": 3,
+    "design": 2
+  },
+  "calendars": {
+    "weekdays": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      14,
+      15,
+      16,
+      17,
+      18,
+      21,
+      22,
+      23,
+      24,
+      25,
+      28,
+      29,
+      30,
+      31,
+      32,
+      35,
+      36,
+      37,
+      38,
+      39,
+      42,
+      43,
+      44,
+      45,
+      46,
+      49,
+      50,
+      51,
+      52,
+      53,
+      56,
+      57,
+      58,
+      59,
+      60,
+      63,
+      64,
+      65,
+      66,
+      67,
+      70,
+      71,
+      72,
+      73,
+      74,
+      77,
+      78,
+      79,
+      80,
+      81,
+      84,
+      85,
+      86,
+      87,
+      88,
+      91,
+      92,
+      93,
+      94,
+      95,
+      98,
+      99,
+      100,
+      101,
+      102,
+      105,
+      106,
+      107,
+      108,
+      109,
+      112,
+      113,
+      114,
+      115,
+      116,
+      119,
+      120,
+      121,
+      122,
+      123,
+      126,
+      127,
+      128,
+      129,
+      130,
+      133,
+      134,
+      135,
+      136,
+      137,
+      140,
+      141,
+      142,
+      143,
+      144,
+      147,
+      148,
+      149,
+      150,
+      151,
+      154,
+      155,
+      156,
+      157,
+      158,
+      161,
+      162,
+      163,
+      164,
+      165,
+      168,
+      169,
+      170,
+      171,
+      172,
+      175,
+      176,
+      177,
+      178,
+      179,
+      182,
+      183,
+      184,
+      185,
+      186,
+      189,
+      190,
+      191,
+      192,
+      193,
+      196,
+      197,
+      198,
+      199,
+      200,
+      203,
+      204,
+      205,
+      206,
+      207
+    ],
+    "daily": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209
+    ]
+  },
+  "tasks": [
+    {
+      "id": "T00000",
+      "project": "P1",
+      "duration": 1,
+      "predecessors": [],
+      "demands": {
+        "engineering": 2
+      },
+      "calendar": "weekdays"
+    },
+    {
+      "id": "T00001",
+      "project": "P2",
+      "duration": 1,
+      "predecessors": [],
+      "demands": {
+        "design": 1
+      },
+      "calendar": "weekdays"
+    },
+    {
+      "id": "T00002",
+      "project": "P3",
+      "duration": 1,
+      "predecessors": [
+        "T00000",
+        "T00001"
+      ],
+      "demands": {
+        "engineering": 1
+      },
+      "calendar": "weekdays"
+    },
+    {
+      "id": "T00003",
+      "project": "P4",
+      "duration": 3,
+      "predecessors": [
+        "T00000",
+        "T00002"
+      ],
+      "demands": {
+        "engineering": 2
+      },
+      "calendar": "weekdays"
+    },
+    {
+      "id": "T00004",
+      "project": "P5",
+      "duration": 1,
+      "predecessors": [
+        "T00002"
+      ],
+      "demands": {
+        "engineering": 2
+      },
+      "calendar": "daily"
+    },
+    {
+      "id": "T00005",
+      "project": "P1",
+      "duration": 1,
+      "predecessors": [
+        "T00001"
+      ],
+      "demands": {
+        "analytics": 1
+      },
+      "calendar": "weekdays"
+    },
+    {
+      "id": "T00006",
+      "project": "P2",
+      "duration": 2,
+      "predecessors": [
+        "T00000"
+      ],
+      "demands": {
+        "analytics": 2
+      },
+      "calendar": "weekdays"
+    },
+    {
+      "id": "T00007",
+      "project": "P3",
+      "duration": 1,
+      "predecessors": [
+        "T00003",
+        "T00004"
+      ],
+      "demands": {
+        "analytics": 1
+      },
+      "calendar": "daily"
+    },
+    {
+      "id": "T00008",
+      "project": "P4",
+      "duration": 1,
+      "predecessors": [
+        "T00004",
+        "T00005"
+      ],
+      "demands": {
+        "design": 1
+      },
+      "calendar": "weekdays"
+    },
+    {
+      "id": "T00009",
+      "project": "P5",
+      "duration": 2,
+      "predecessors": [
+        "T00004",
+        "T00007"
+      ],
+      "demands": {
+        "engineering": 1
+      },
+      "calendar": "weekdays"
+    },
+    {
+      "id": "T00010",
+      "project": "P1",
+      "duration": 2,
+      "predecessors": [
+        "T00006"
+      ],
+      "demands": {
+        "design": 2
+      },
+      "calendar": "weekdays"
+    },
+    {
+      "id": "T00011",
+      "project": "P2",
+      "duration": 1,
+      "predecessors": [
+        "T00008"
+      ],
+      "demands": {
+        "design": 2
+      },
+      "calendar": "weekdays"
+    },
+    {
+      "id": "T00012",
+      "project": "P3",
+      "duration": 3,
+      "predecessors": [
+        "T00006",
+        "T00008"
+      ],
+      "demands": {
+        "engineering": 1
+      },
+      "calendar": "daily"
+    },
+    {
+      "id": "T00013",
+      "project": "P4",
+      "duration": 3,
+      "predecessors": [
+        "T00009"
+      ],
+      "demands": {
+        "design": 1
+      },
+      "calendar": "daily"
+    },
+    {
+      "id": "T00014",
+      "project": "P5",
+      "duration": 1,
+      "predecessors": [],
+      "demands": {
+        "engineering": 2
+      },
+      "calendar": "daily"
+    },
+    {
+      "id": "T00015",
+      "project": "P1",
+      "duration": 1,
+      "predecessors": [
+        "T00008"
+      ],
+      "demands": {
+        "design": 2
+      },
+      "calendar": "weekdays"
+    },
+    {
+      "id": "T00016",
+      "project": "P2",
+      "duration": 3,
+      "predecessors": [
+        "T00011",
+        "T00015"
+      ],
+      "demands": {
+        "analytics": 1
+      },
+      "calendar": "daily"
+    },
+    {
+      "id": "T00017",
+      "project": "P3",
+      "duration": 1,
+      "predecessors": [],
+      "demands": {
+        "design": 2
+      },
+      "calendar": "daily"
+    },
+    {
+      "id": "T00018",
+      "project": "P4",
+      "duration": 1,
+      "predecessors": [
+        "T00012",
+        "T00016"
+      ],
+      "demands": {
+        "engineering": 2
+      },
+      "calendar": "weekdays"
+    },
+    {
+      "id": "T00019",
+      "project": "P5",
+      "duration": 1,
+      "predecessors": [],
+      "demands": {
+        "engineering": 1
+      },
+      "calendar": "daily"
+    },
+    {
+      "id": "T00020",
+      "project": "P1",
+      "duration": 2,
+      "predecessors": [
+        "T00013",
+        "T00015"
+      ],
+      "demands": {
+        "design": 2
+      },
+      "calendar": "daily"
+    },
+    {
+      "id": "T00021",
+      "project": "P2",
+      "duration": 3,
+      "predecessors": [
+        "T00013",
+        "T00018"
+      ],
+      "demands": {
+        "engineering": 2
+      },
+      "calendar": "daily"
+    },
+    {
+      "id": "T00022",
+      "project": "P3",
+      "duration": 2,
+      "predecessors": [],
+      "demands": {
+        "analytics": 1
+      },
+      "calendar": "daily"
+    },
+    {
+      "id": "T00023",
+      "project": "P4",
+      "duration": 3,
+      "predecessors": [],
+      "demands": {
+        "design": 2
+      },
+      "calendar": "weekdays"
+    },
+    {
+      "id": "T00024",
+      "project": "P5",
+      "duration": 3,
+      "predecessors": [
+        "T00017",
+        "T00022"
+      ],
+      "demands": {
+        "analytics": 1
+      },
+      "calendar": "weekdays"
+    },
+    {
+      "id": "T00025",
+      "project": "P1",
+      "duration": 3,
+      "predecessors": [
+        "T00019"
+      ],
+      "demands": {
+        "design": 1
+      },
+      "calendar": "daily"
+    },
+    {
+      "id": "T00026",
+      "project": "P2",
+      "duration": 1,
+      "predecessors": [
+        "T00018"
+      ],
+      "demands": {
+        "analytics": 2
+      },
+      "calendar": "weekdays"
+    },
+    {
+      "id": "T00027",
+      "project": "P3",
+      "duration": 1,
+      "predecessors": [],
+      "demands": {
+        "design": 1
+      },
+      "calendar": "weekdays"
+    },
+    {
+      "id": "T00028",
+      "project": "P4",
+      "duration": 1,
+      "predecessors": [
+        "T00026",
+        "T00027"
+      ],
+      "demands": {
+        "design": 1
+      },
+      "calendar": "weekdays"
+    },
+    {
+      "id": "T00029",
+      "project": "P5",
+      "duration": 1,
+      "predecessors": [
+        "T00025",
+        "T00028"
+      ],
+      "demands": {
+        "analytics": 2
+      },
+      "calendar": "weekdays"
+    }
+  ]
+}
