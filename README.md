@@ -48,4 +48,4 @@ The Python application has no network dependencies and can run directly without 
 
 ## Provenance
 
-This starter was generated with AI assistance. Review, modify, and test it yourself before relying on it or sharing it. Confirm that its provenance and maturity meet any external program's existing-codebase rules. No license is assigned by this package; choose one only after confirming your rights and any applicable program terms.
+This starter was generated with AI assistance. Review, modify, and test it yourself before relying on it or sharing it. Confirm that its provenance and maturity meet any external program's existing-codebase rules. This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
