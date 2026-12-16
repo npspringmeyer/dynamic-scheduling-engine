@@ -34,7 +34,23 @@ The browser supports up to 300 tasks; larger datasets can be run using the CLI. 
 - `.devcontainer/devcontainer.json`: Codespaces configuration; not required for offline execution.
 - `.github/workflows/tests.yml`: GitHub Actions tests.
 
-## Data model and assumptions
+## Technology Stack
+
+### Current Implementation
+- Python 3.10+
+- Python standard library
+- HTML, CSS, and JavaScript
+- JSON-based data storage
+- unittest
+- GitHub Actions
+- GitHub Codespaces
+
+### Planned Extensions
+- NumPy and SciPy for numerical computations,
+  statistical analysis, and independent validation
+- FastAPI for the backend API
+- SQLite for persistent project and scenario storage
+- Custom scheduling and optimization algorithms## Data model and assumptions
 
 Input JSON has `horizon` (number of discrete days), `capacities` (resource pool to positive integer capacity), `calendars` (calendar to list of available zero-based days), and `tasks`. A task has `id`, `project`, `duration`, `predecessors`, `demands`, and `calendar`. Dependencies are finish-to-start with zero lag. Start is inclusive and finish exclusive. Tasks are nonpreemptive and must occupy consecutive available calendar days; they cannot pause over weekends. Resource capacities are constant; task calendar availability varies by day. Resources are aggregate renewable pools, not named people. The deterministic baseline uses lexicographic topological order and chooses the first feasible start. It does not prove infeasibility when placement fails and does not guarantee an optimal makespan. Critical path ignores calendars and resources and is a lower bound only.
 
